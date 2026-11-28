@@ -15,11 +15,11 @@ select, input[type='number'], input[type='text'], input:not([type]) { background
 input:focus, select:focus { outline: 1px solid var(--accent); }
 
 .app { display: flex; flex-direction: column; height: 100%; }
-.transport { display: flex; align-items: center; gap: 6px; padding: 5px 8px; background: linear-gradient(#323b42, #283036); border-bottom: 1px solid var(--line); flex-wrap: nowrap; overflow: hidden; -webkit-app-region: drag; }
+.transport { display: flex; align-items: center; gap: 6px; padding: 5px 8px; background: linear-gradient(#323b42, #283036); border-bottom: 1px solid var(--line); flex-wrap: nowrap; position: relative; z-index: 20000; -webkit-app-region: drag; }
 .app.mac .transport { padding-left: 80px; }
 .transport > * { -webkit-app-region: no-drag; }
 .tp-group { display: flex; align-items: center; gap: 4px; padding-right: 8px; border-right: 1px solid #1e2427; }
-.tp-group.grow { flex: 1 1 0; min-width: 0; border: 0; justify-content: flex-end; }
+.tp-group.grow { flex: 1 1 0; min-width: 0; overflow: hidden; border: 0; justify-content: flex-end; }
 .tp-group { flex-shrink: 0; }
 .logo img { margin-right: 6px; border-radius: 5px; }
 .logo { display: flex; align-items: center; font-weight: 800; color: var(--accent); font-size: 15px; margin-right: 6px; letter-spacing: -0.5px; }
