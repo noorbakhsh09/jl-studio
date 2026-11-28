@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#343e46"/>
+      <stop offset="1" stop-color="#161b1f"/>
+    </linearGradient>
+    <linearGradient id="or" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb066"/>
+      <stop offset="1" stop-color="#ff6a1f"/>
+    </linearGradient>
+    <linearGradient id="gr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a6f07f"/>
+      <stop offset="1" stop-color="#4fbf3a"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1024" height="1024" rx="230" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1024" height="1024" rx="230" fill="url(#shine)"/>
+  <!-- step-sequencer row -->
+  <g opacity="0.9">
+    <rect x="152" y="760" width="132" height="64" rx="18" fill="url(#or)"/>
+    <rect x="310" y="760" width="132" height="64" rx="18" fill="#3d4850"/>
+    <rect x="468" y="760" width="132" height="64" rx="18" fill="url(#or)"/>
+    <rect x="626" y="760" width="132" height="64" rx="18" fill="#3d4850"/>
+    <rect x="784" y="760" width="88" height="64" rx="18" fill="url(#gr)"/>
+  </g>
+  <!-- J -->
+  <path d="M430 196 h96 v330 c0 120 -70 190 -186 190 c-62 0 -112 -18 -150 -50 l52 -80 c26 22 56 34 92 34 c60 0 96 -34 96 -104 z" fill="url(#or)"/>
+  <!-- L -->
+  <path d="M590 196 h96 v424 h192 v86 h-288 z" fill="#e9eef1"/>
+  <!-- play triangle accent -->
+  <path d="M770 238 l90 52 l-90 52 z" fill="url(#gr)"/>
+</svg>
