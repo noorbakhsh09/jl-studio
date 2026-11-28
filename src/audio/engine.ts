@@ -38,7 +38,7 @@ export class Graph {
         const input = ctx.createGain(), pan = ctx.createStereoPanner(), vol = ctx.createGain(), analyser = ctx.createAnalyser()
         analyser.fftSize = 512
         pan.connect(vol).connect(analyser)
-        s = { input, fx: [], fxKey: '', pan, vol, analyser, route: -2 }
+        s = { input, fx: [], fxKey: '\u0000init', pan, vol, analyser, route: -2 }
         this.strips[i] = s
       }
       const key = m.effects.map(e => e.id + e.kind).join('|')
