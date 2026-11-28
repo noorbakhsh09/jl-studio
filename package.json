@@ -79,13 +79,28 @@
           "arch": [
             "x64"
           ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "x64"
+          ]
         }
       ],
       "icon": "build/icon.ico"
     },
     "nsis": {
       "oneClick": false,
-      "allowToChangeInstallationDirectory": true
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "JL-Studio-${version}-win-${arch}-setup.${ext}",
+      "installerLanguages": [
+        "en_US"
+      ],
+      "multiLanguageInstaller": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "JL Studio",
+      "warningsAsErrors": false
     },
     "linux": {
       "target": [
@@ -95,7 +110,8 @@
       "icon": "build/icon-512.png"
     },
     "compression": "maximum",
-    "asar": true
+    "asar": true,
+    "artifactName": "JL-Studio-${version}-${os}-${arch}.${ext}"
   },
   "devDependencies": {
     "@types/react": "^19.3.3",

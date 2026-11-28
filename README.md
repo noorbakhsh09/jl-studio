@@ -57,8 +57,8 @@
 ## Download
 
 Get the latest build from [Releases](../../releases):
-- **macOS**: `JL Studio-x.y.z-arm64.dmg` (Apple Silicon) or `-x64.dmg` (Intel)
-- **Windows**: `JL Studio Setup x.y.z.exe`
+- **macOS**: `JL-Studio-x.y.z-mac-arm64.dmg` (Apple Silicon) or `JL-Studio-x.y.z-mac-x64.dmg` (Intel)
+- **Windows**: `JL-Studio-x.y.z-win-x64-setup.exe` (installer) or `JL-Studio-x.y.z-win-x64.zip` (portable)
 
 > The builds are not code-signed. On macOS, right-click the app and choose **Open** the first time.
 > On Windows, click **More info → Run anyway** in SmartScreen.
