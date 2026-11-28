@@ -1,7 +1,7 @@
 {
   "name": "jl-studio",
   "productName": "JL Studio",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A free, fast, open-source pattern-based DAW (digital audio workstation) for macOS and Windows, built with Electron, React and the Web Audio API.",
   "main": "electron/main.cjs",
   "author": "JL Studio contributors",
